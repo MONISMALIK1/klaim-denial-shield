@@ -7,13 +7,6 @@ documentation, timely-filing breaches, duplicates — *before* a claim is sent,
 and auto-drafts a fact-grounded appeal preview for each rejection code. Built
 as a targeted outreach demo for **Klaim** (Abu Dhabi AI healthcare-fintech).
 
-> **The pitch in one line:** *"UAE insurers now run AI-based claim validation
-> and denials are climbing — providers report 80% of revenue stuck in pending
-> claims. I built a pre-submission shield that scores denial risk against the
-> actual DHA/DOH rejection categories and catches 70% of at-risk value before
-> it's ever submitted — plus an appeal agent that only cites facts on file,
-> never invents a clinical justification."*
-
 ---
 
 ## Why this project exists (the problem — researched, not assumed)
